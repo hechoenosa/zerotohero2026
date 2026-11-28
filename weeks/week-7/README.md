@@ -49,7 +49,7 @@ Still building? That's normal, and most of you are. Keep vibing, with one rule: 
 3. 🎬 A talk from Alex · *coming soon*
 4. 🎬 [The prizes](https://drive.google.com/file/d/1yLrplFw3tvT1Zu2HwXYTYgpB_FgWVWji/view) (4 min): What you can win on Demo Day
 
-**Optional:** 🎬 [How I use AI](https://drive.google.com/file/d/1_qp96ZLHBifWMC1ftaL1JAz0Z2rk7GlM/view): Syed, one of our remote mentors
+**Optional, and really worth it:** 🎬 [Building real apps with AI](https://drive.google.com/file/d/1_qp96ZLHBifWMC1ftaL1JAz0Z2rk7GlM/view): Syed, one of our remote mentors
 
 ## STEP 2 · Make one thing work, start to end ✅
 

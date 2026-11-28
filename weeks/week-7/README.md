@@ -134,6 +134,19 @@ Prizes are paid in bitcoin. To receive yours, you (or a parent) need a way to ac
 
 **Bonus:** Want your project to take payments or donations? **[Accept bitcoin in your project](bitcoin-jungle.md)** has an infographic and two ready-made AI prompts, one simple and one advanced.
 
+## 📚 Supplementary AI education (optional)
+
+Free learning from the teams who make the tools. Pick the one you use.
+
+| | What it is | Link |
+|---|---|---|
+| **GitHub Copilot** | GitHub's own hands-on exercise, done inside GitHub. Under an hour | [Getting started with GitHub Copilot](https://github.com/skills/getting-started-with-github-copilot) |
+| **Lovable** | Lovable's docs, the free Lovable Academy videos, and Lovable 101 | [Lovable docs](https://docs.lovable.dev/) · [Lovable 101](https://lovable.dev/faq/tutorials/lovable-101) |
+| **Claude** | Anthropic Academy: free courses with certificates, like Claude 101 and AI Fluency | [Anthropic Academy](https://anthropic.com/learn) |
+| **Claude skills** | A catalogue of 119 Claude skills, with what each one does and how to install it | [Collective Brain skills](https://collectivebrain.de/en/skills/) |
+
+> Claude is for ages 18 and up. Under 18? Use it with a parent's account.
+
 ## ✅ Done when
 
 - ☐ Watched the videos

@@ -44,10 +44,10 @@ Still building? That's normal, and most of you are. Keep vibing, with one rule: 
 
 ▶️ **[All the videos on one page](https://hechoenosa.github.io/zerotohero2026/weeks/week-7/)**
 
-1. 🎬 How to get ready for Demo Day (4 min): Anastasia · *coming soon*
+1. 🎬 [How to get ready for Demo Day](https://drive.google.com/file/d/12Ngfh5dH22eVdYgs7IBnBVzF_0zvhddq/view) (5 min): Anastasia
 2. 🎬 A talk from Zamir · *coming soon*
 3. 🎬 A talk from Alex · *coming soon*
-4. 🎬 The prizes · *coming soon*
+4. 🎬 [The prizes](https://drive.google.com/file/d/1yLrplFw3tvT1Zu2HwXYTYgpB_FgWVWji/view) (4 min): What you can win on Demo Day
 
 **Optional:** 🎬 [How I use AI](https://drive.google.com/file/d/1_qp96ZLHBifWMC1ftaL1JAz0Z2rk7GlM/view): Syed, one of our remote mentors
 

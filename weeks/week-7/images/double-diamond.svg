@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 350" role="img" aria-label="Zero to Hero 2026, where we are today: Week 7, closing the second diamond" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 350" role="img" aria-label="Zero to Hero 2026, where we are today: Weeks 7–8, closing the second diamond" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5">
 <style>
 .bg{fill:#fbfaf7} .ink{fill:#1d1d1b} .q{fill:#6b6a66} .b{font-weight:600}
 .dia{fill:#eef3ef;stroke:#8a8f88;stroke-width:1.25} .grid{stroke:#c9cbc4;stroke-dasharray:3 3}
@@ -24,7 +24,7 @@
 
 <text x="316" y="85" class="q">Diamond 2 · the solution</text>
 <polygon points="316,175 470,95 736,175 470,255" class="dia"/>
-<polygon points="316,175 470,95 612,140.0 612,210.0 470,255" class="done"/>
+<polygon points="316,175 470,95 590,131.1 590,218.9 470,255" class="done"/>
 <line x1="470" y1="97" x2="470" y2="253" class="grid"/>
 <line x1="590" y1="131" x2="590" y2="219" class="grid"/>
 <text x="384" y="171" text-anchor="middle" font-size="13.5" class="ink b">Develop</text>
@@ -41,8 +41,8 @@
 <circle cx="736" cy="175" r="5" class="acc"/>
 <text x="736" y="288" text-anchor="end" class="ink b">Demo Day · 12 Dec</text>
 
-<line x1="612" y1="70" x2="612" y2="252" class="here"/>
-<path d="M612 266 L604 252 L620 252 z" class="heref"/>
+<line x1="590" y1="70" x2="590" y2="252" class="here"/>
+<path d="M590 266 L582 252 L598 252 z" class="heref"/>
 <circle cx="330" cy="330" r="4.5" class="heref"/>
-<text x="340" y="334" font-size="13" class="b" style="fill:inherit"><tspan class="heref">You are here · Week 7, closing the second diamond</tspan></text>
+<text x="340" y="334" font-size="13" class="b" style="fill:inherit"><tspan class="heref">You are here · Weeks 7–8, closing the second diamond</tspan></text>
 </svg>

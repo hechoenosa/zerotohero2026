@@ -66,9 +66,9 @@ You build the remaining screens, test every line of your TRD, and hand your phon
 ### 5 · Deliver · Weeks 7–8
 **The question:** can we explain it and show it?
 
-You write your README in your own words, make 5 slides, and rehearse a 3-minute demo. Code freezes on **Thu 10 Dec at 8 pm**. On **Demo Day, Sat 12 Dec**, every team presents.
+You make one feature work from start to end, write your README in your own words, make your slides from a template, and rehearse a 5-minute presentation with a live demo. Code freezes on **Thu 10 Dec at 8 pm**. On **Demo Day, Sat 12 Dec**, every team presents at their station.
 
-- **You make:** `README.md`, `presentation/final.pdf`, a 3-minute demo
+- **You make:** `README.md`, your slides, a live demo
 - **On GitHub:** your final version, frozen
 - **Skills:** writing docs, telling a story, presenting
 - **Checkpoint 4 · rehearse the demo**

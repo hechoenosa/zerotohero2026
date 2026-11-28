@@ -1,6 +1,6 @@
-[← Week 6](../week-6/) · **Week 7 · Get ready for Demo Day** · [Week 8 →](../week-8/)
+[← Week 6](../week-6/) · **Weeks 7–8 · Get ready for Demo Day**
 
-# Week 7 · Get ready for Demo Day
+# Weeks 7–8 · Get ready for Demo Day
 
 ### 🔴 Code freeze: Thursday 10 December, 8 pm · Your project and README on GitHub
 
@@ -19,7 +19,7 @@ You have to be there to win a prize.
 
 ## 🛠️ Where you are now
 
-![Zero to Hero 2026 · the double diamond · you are here: Week 7, closing the second diamond](images/double-diamond.svg)
+![Zero to Hero 2026 · the double diamond · you are here: Weeks 7–8, closing the second diamond](images/double-diamond.svg)
 
 You're closing the second diamond. Time to get ready to show what you made.
 
@@ -40,7 +40,7 @@ Still building? That's normal, and most of you are. Keep vibing, with one rule: 
 
 ## STEP 1 · Watch 🎬
 
-▶️ **[All Week 7 videos on one page](https://hechoenosa.github.io/zerotohero2026/weeks/week-7/)**
+▶️ **[All the videos on one page](https://hechoenosa.github.io/zerotohero2026/weeks/week-7/)**
 
 1. 🎬 How to get ready for Demo Day (4 min): Anastasia · *coming soon*
 2. 🎬 A talk from Zamir · *coming soon*
@@ -126,9 +126,11 @@ You can keep committing until code freeze. Submit on time and you earn the **Shi
 
 <img src="../../assets/badges/03-shipped.png" width="110" alt="Shipped badge">
 
-## ₿ Bonus: Bitcoin Jungle wallet
+## ₿ Get ready to receive your prize
 
-Want your project to take payments or donations? How to add a Bitcoin Jungle wallet: *coming soon*
+Prizes are paid in bitcoin. To receive yours, you (or a parent) need a way to accept bitcoin. One way is a **Bitcoin Jungle wallet**. How to set one up: *coming soon*
+
+**Bonus:** Want your project to take payments or donations? You can add a Bitcoin Jungle wallet to it too. Guide: *coming soon*
 
 ## ✅ Done when
 
@@ -152,4 +154,4 @@ Check [STUCK.md](https://github.com/hechoenosa/zerotohero2026/blob/main/STUCK.md
 
 ---
 
-[← Week 6](../week-6/) · **Week 7 · Get ready for Demo Day** · [Week 8 →](../week-8/)
+[← Week 6](../week-6/) · **Weeks 7–8 · Get ready for Demo Day**

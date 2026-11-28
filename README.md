@@ -40,10 +40,9 @@ Not sure? Start with Zero to Hero.
 | [4](weeks/week-4/) | Sat 14 Nov | Design your product → PRD.md | Anastasia | Define | ✅ |
 | [5](weeks/week-5/) | Sat 21 Nov · VIBE JAM | Your TRD → TRD.md + Vibe Jam | Anastasia · all mentors at the Jam | Develop | ✅ |
 | [6](weeks/week-6/) | Sat 28 Nov | Build together | All mentors · coworking, no special programming | Test | 🔒 Coming soon |
-| [7](weeks/week-7/) | Sat 5 Dec | Presentation prep | Emilie (story) · Lee (README) · team mentors | Deliver | 🔒 Coming soon |
-| [8](weeks/week-8/) | Code freeze Thu 10 Dec, 8 pm · Demo Day Sat 12 Dec | Code freeze + Demo Day | All mentors | Deliver | 🔒 Coming soon |
+| [7–8](weeks/week-7/) | Code freeze Thu 10 Dec, 8 pm · Demo Day Sat 12 Dec | Get ready for Demo Day | All mentors | Deliver | ✅ |
 
-**Spark Night:** Mon 19 Oct · **Code freeze:** Thu 10 Dec, 8 pm · **Demo Day:** Sat 12 Dec (location TBD)
+**Spark Night:** Mon 19 Oct · **Code freeze:** Thu 10 Dec, 8 pm · **Demo Day:** Sat 12 Dec, Main Shala, Awake Realm, Uvita
 
 
 ## 🗺️ The roadmap

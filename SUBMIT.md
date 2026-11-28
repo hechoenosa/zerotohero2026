@@ -33,23 +33,21 @@ Your repo, your tools, your pace. Starting fresh? Click **Use this template** on
 
 ## 4. Submit by Thu 10 Dec, 8 pm
 
-Comment on your issue with:
+Use the same form as everyone: **[🏁 Final submission form](https://hechoenosa.github.io/zerotohero2026/forms/final.html)**. Everything you need is on the [Week 7 page](weeks/week-7/).
 
-1. **✅ Ready**
-2. **A demo video**, 2 to 3 minutes, showing your app working. A screen recording is best. An unlisted YouTube or Google Drive link is fine.
-3. **How to try it**: A live link, or screenshots if it isn't online.
-4. **Your repo link**, if you want to share it.
-5. **If you started before Hecho en Osa**: What you built during the program.
+- **Your repo is private?** Make a small **public** repo with your README in it, and submit that one. The README is what we need: what your project is, how it works, and how to try it.
+- **Your slides:** Copy a [Demo Day template](weeks/week-7/#step-4--make-your-slides-) and add the link to the form.
+- **If you started before Hecho en Osa:** The form asks what you built during the program.
 
-A mentor replies to confirm you're in and sends Demo Day details.
+A minute after you submit, you get a reply that checks your repo and README. After 8 pm the form closes.
 
 ## 5. Demo Day
 
-You present your project live, with slides: the problem, a demo and what you built. Judges see your demo video and your presentation.
+You present your project live at your station: 5 minutes for your slides and a live demo, then 2 minutes for the judges' questions.
 
 ## Rules that still apply
 
-- **Stay private:** Handles or first names only, no faces, phone numbers or keys in your code or your video.
+- **Stay private:** Handles or first names only, no faces, phone numbers or keys in your code or your slides.
 - **Explain every line.** AI is allowed. Code nobody on your team can explain isn't.
 
 All rules: [RULES.md](RULES.md) · Questions: the Hackathon WhatsApp group

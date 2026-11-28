@@ -1,0 +1,105 @@
+name: "🏁 Final submission · Code freeze Thu 10 Dec, 8 pm"
+description: Send your finished project for Demo Day. About 10 minutes. Everyone, Zero to Hero and Pro.
+title: "Final: "
+labels: ["final"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        **Title:** Write your project name after `Final: `, like `Final: bird-spotter`. Spanish is fine. *Puedes escribir en español.*
+
+        **Deadline:** Thursday 10 December, 8 pm Costa Rica time. After that this form closes, and late submissions can't be judged.
+
+        **Before you start:** Your repo is **public**, and your **README.md** says what your project is, how it works, and how to try it. Pro with a private repo? Make a small public repo with your README in it, and submit that one.
+
+        A minute after you press **Create**, you get a reply that checks your repo and README.
+  - type: dropdown
+    id: division
+    attributes:
+      label: "Division 🏆"
+      options: ["Zero to Hero", "Pro", "Physical build"]
+    validations:
+      required: true
+  - type: dropdown
+    id: kind
+    attributes:
+      label: "What did you build? 🛠️"
+      options: ["An app or tool", "A game", "A physical build", "Something else"]
+    validations:
+      required: true
+  - type: input
+    id: team
+    attributes:
+      label: "Team number 🔢"
+      description: "Your Mentor Room number"
+      placeholder: "12"
+    validations:
+      required: true
+  - type: input
+    id: name
+    attributes:
+      label: "Project name 🏷️"
+      placeholder: bird-spotter
+    validations:
+      required: true
+  - type: input
+    id: builders
+    attributes:
+      label: "Builders 👩‍💻"
+      description: "First names only"
+      placeholder: "Ana, Leo"
+    validations:
+      required: true
+  - type: input
+    id: mentor
+    attributes:
+      label: "Mentor 🧑‍🏫"
+      description: "First name"
+    validations:
+      required: true
+  - type: input
+    id: repo
+    attributes:
+      label: "Link to my repo 📁"
+      placeholder: https://github.com/your-handle/your-project
+    validations:
+      required: true
+  - type: input
+    id: live
+    attributes:
+      label: "Where can judges try it? 🌐"
+      description: "Your live link. Leave empty if it only runs on your computer."
+      placeholder: https://your-handle.github.io/your-project
+  - type: input
+    id: deck
+    attributes:
+      label: "My Demo Day slides 🎤"
+      description: "A Google Slides link (Share → Anyone with the link can view), or the path to a PDF in your repo"
+      placeholder: https://docs.google.com/presentation/d/...
+    validations:
+      required: true
+  - type: input
+    id: ai
+    attributes:
+      label: "AI tools we used 🤖"
+      placeholder: "Lovable, Copilot, none"
+    validations:
+      required: true
+  - type: textarea
+    id: before
+    attributes:
+      label: "Pro only: Did you start before Hecho en Osa? What did you build during the program?"
+      placeholder: "We started the login in September. During the program we built the map and the alerts."
+  - type: checkboxes
+    id: check
+    attributes:
+      label: "Before you press Create ✅"
+      options:
+        - label: "My README says what the project is, how it works, and how to try it"
+          required: true
+        - label: "My one main feature works from start to end"
+          required: true
+        - label: "Someone on our team can explain every part, including what the AI wrote"
+          required: true
+        - label: "No secret keys, passwords, phone numbers or faces in my repo"
+          required: true

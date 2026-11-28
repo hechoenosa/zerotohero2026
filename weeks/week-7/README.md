@@ -1,11 +1,155 @@
-[← Week 6](../week-6/) · **Week 7 · Presentation prep** · [Week 8 →](../week-8/)
+[← Week 6](../week-6/) · **Week 7 · Get ready for Demo Day** · [Week 8 →](../week-8/)
 
-# Week 7 · Presentation prep
+# Week 7 · Get ready for Demo Day
 
-> 🔒 **This week isn't open yet.**
+### 🔴 Code freeze: Thursday 10 December, 8 pm · Your project and README on GitHub
 
-**Build Hour:** Sat 5 Dec · **Leads:** Emilie (story and slides), Lee (README) · **Due:** Sun 6 Dec, 8 pm · **Phase:** Deliver · **Checkpoint 4**
+**Quick links:** [🎬 All videos](https://hechoenosa.github.io/zerotohero2026/weeks/week-7/) · [🏁 Final submission form](https://hechoenosa.github.io/zerotohero2026/forms/final.html) · [🎤 Slides for apps and tools](https://docs.google.com/presentation/d/18FqEpAv9nCgvmV_ItUICyCKMiVmWh4OWXychwK5Cpp0/copy) · [🎮 Slides for games](https://docs.google.com/presentation/d/1KKxcDoPPiCHWQaCnTNskjpwwgek50JlMCagEa8lPVMo/copy) · [🆘 Stuck?](https://github.com/hechoenosa/zerotohero2026/blob/main/STUCK.md)
+
+## 📅 Save the date: Demo Day
+
+**Saturday 12 December · Main Shala, Awake Realm, Uvita**
+
+- **9:15 am:** Arrive and set up your station
+- **10 am:** Demo Day starts. Judges visit every station
+
+You have to be there to win a prize.
+
+![Save the date: Demo Day, Saturday 12 December. Arrive at 9:15 am to set up your station.](images/save-the-date.png)
+
+## 🛠️ Where you are now
+
+![Zero to Hero 2026 · the double diamond · you are here: Week 7, closing the second diamond](images/double-diamond.svg)
+
+You're closing the second diamond. Time to get ready to show what you made.
+
+Still building? That's normal, and most of you are. Keep vibing, with one rule: **don't work on 10 features. Make one feature work.**
+
+- **Test it.** At least one feature works from start to end. That's your MVP: the smallest version of your idea that works. Not sure what yours is? Look back at [Week 4](../week-4/).
+- **Understand it.** You can explain every part, including what the AI wrote.
+- **Button it up.** Your README, your slides, your demo plan. Then rehearse.
+
+![This week: Watch the videos, make one thing work, write your README, make your slides, rehearse, submit by code freeze](images/00-this-week.png)
+
+| | 🌱 Zero to Hero | 🚀 Pro |
+|---|---|---|
+| **Videos** | Watch all | Watch all |
+| **README.md** | Required | Required |
+| **Slides** | Required | Required |
+| **What you send** | [🏁 Final submission form](https://hechoenosa.github.io/zerotohero2026/forms/final.html) | [🏁 Final submission form](https://hechoenosa.github.io/zerotohero2026/forms/final.html) |
+
+## STEP 1 · Watch 🎬
+
+▶️ **[All Week 7 videos on one page](https://hechoenosa.github.io/zerotohero2026/weeks/week-7/)**
+
+1. 🎬 How to get ready for Demo Day (4 min): Anastasia · *coming soon*
+2. 🎬 A talk from Zamir · *coming soon*
+3. 🎬 A talk from Alex · *coming soon*
+4. 🎬 The prizes · *coming soon*
+
+**Optional:** 🎬 How I use AI, from Syed, one of our remote mentors · *coming soon*
+
+## STEP 2 · Make one thing work, start to end ✅
+
+- ☐ Run your main feature from start to end, 3 times in a row
+- ☐ Ask someone outside your team to try it, without your help. Watch what confuses them
+- ☐ Try it wrong on purpose: an empty box, a wrong tap, a weird answer
+- ☐ Fix what breaks. Can't fix it before code freeze? Cut it. Small and working beats big and broken
+- ☐ Commit after every fix
+
+## STEP 3 · Write your README 📄
+
+Your README is the first thing judges open. It has the **same parts as your slides**, so you write it once and use it twice. Copy this into your README.md and fill in the brackets:
+
+```markdown
+# [Project name] · Team [#] · [Zero to Hero / Pro]
+
+[One sentence: what it does, and who it's for]
+
+## What we solve
+[Project] solves [problem] for [person]. For example: [a real situation]
+
+## How we built it
+Tools, what we gave the AI, and one thing the AI got wrong
+
+## How it works inside
+What people see → the rules → the data. Where it lives
+
+## What we learned and next steps
+Who tried it and what we changed, what works, what's still broken, what's next
+
+## Try it
+Live link: [link]
+How to run it on your computer: [steps]
+```
+
+## STEP 4 · Make your slides 🎤
+
+Open a template and press **Make a copy**:
+
+- 🎤 **[Slides for apps and tools](https://docs.google.com/presentation/d/18FqEpAv9nCgvmV_ItUICyCKMiVmWh4OWXychwK5Cpp0/copy)**
+- 🎮 **[Slides for games](https://docs.google.com/presentation/d/1KKxcDoPPiCHWQaCnTNskjpwwgek50JlMCagEa8lPVMo/copy)**
+
+It's a starting point, not a rule. Change the design, add slides, add photos of your drawings. Keep the same steps, and look in the speaker notes for the questions judges might ask.
+
+**Your time at your station:** 5 minutes for your slides and a live demo, then 2 minutes for the judges' questions.
+
+**How judges score:**
+
+![How judges score: 30% design and product vision, 30% building and technology, 40% your presentation](images/01-judging.png)
+
+| | What judges look for |
+|---|---|
+| **30% · Design and product vision** | You know the problem, who it's for and why it matters. You talked to real people. You planned before you built |
+| **30% · Building and technology** | Your demo works and solves that problem. You can explain how it's built and what the AI did. Someone else tried it |
+| **40% · Your presentation** | A clear, short story. On time. Slides and README finished. A smooth live demo. Everyone on the team can answer |
+
+## STEP 5 · Rehearse 🔁
+
+- ☐ Say it out loud with a timer until it fits in **5 minutes**
+- ☐ Practice your demo plan: your link, and the 3 steps you'll show
+- ☐ Present it to your family, a friend or your mentor
+- ☐ Have a backup: screenshots of each demo step, in case the wifi is down
+
+## STEP 6 · Submit by code freeze 🏁
+
+**Deadline: Thursday 10 December, 8 pm.** After that the form closes, and late submissions can't be judged.
+
+1. Make sure your repo is **public** and your README is finished
+2. Open the **[🏁 Final submission form](https://hechoenosa.github.io/zerotohero2026/forms/final.html)**
+3. Title: Write your project name after `Final: `
+4. Add your repo link, your live link and your slides link
+5. Click **Create** 🎉
+6. A minute later you get a reply that checks your repo and README. Fix anything it flags, then edit the form
+
+You can keep committing until code freeze. Submit on time and you earn the **Shipped** badge.
+
+<img src="../../assets/badges/03-shipped.png" width="110" alt="Shipped badge">
+
+## ₿ Bonus: Bitcoin Jungle wallet
+
+Want your project to take payments or donations? How to add a Bitcoin Jungle wallet: *coming soon*
+
+## ✅ Done when
+
+- ☐ Watched the videos
+- ☐ One feature works from start to end, and someone else tried it
+- ☐ README.md finished
+- ☐ Slides finished, and rehearsed in 5 minutes
+- ☐ 🏁 Final submission form sent by Thursday 10 December, 8 pm
+
+## 🔧 Physical builds
+
+Send your judges a final photo of your build by code freeze, Thursday 10 December, 8 pm. For the **Shipped** badge, add a README with photos of your build to GitHub.
+
+## 🚀 Pro
+
+Same final submission form and same deadline. Your repo is private? Make a small **public** repo with your README in it, and submit that one. The README is what we need.
+
+## 🆘 Stuck?
+
+Check [STUCK.md](https://github.com/hechoenosa/zerotohero2026/blob/main/STUCK.md), then ask your mentor in your Mentor Room.
 
 ---
 
-[← Week 6](../week-6/) · **Week 7 · Presentation prep** · [Week 8 →](../week-8/)
+[← Week 6](../week-6/) · **Week 7 · Get ready for Demo Day** · [Week 8 →](../week-8/)

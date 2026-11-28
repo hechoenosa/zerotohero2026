@@ -19,7 +19,7 @@ You have to be there to win a prize.
 
 ## 🛠️ Where you are now
 
-![Zero to Hero 2026 · the double diamond · you are here: Weeks 7–8, closing the second diamond](images/double-diamond.svg)
+![Zero to Hero 2026 · the double diamond · you are here: Weeks 7–8, closing the second diamond](images/double-diamond-v2.svg)
 
 You're closing the second diamond. Time to get ready to show what you made.
 

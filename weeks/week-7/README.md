@@ -130,7 +130,7 @@ You can keep committing until code freeze. Submit on time and you earn the **Shi
 
 ## ₿ Get ready to receive your prize
 
-Prizes are paid in bitcoin. To receive yours, you (or a parent) need a way to accept bitcoin. One way is a **Bitcoin Jungle wallet**. How to set one up: *coming soon*
+Prizes are paid in bitcoin. To receive yours, you (or a parent) need a way to accept bitcoin. One way is a **Bitcoin Jungle wallet**.
 
 **Bonus:** Want your project to take payments or donations? **[Accept bitcoin in your project](bitcoin-jungle.md)** has an infographic and two ready-made AI prompts, one simple and one advanced.
 

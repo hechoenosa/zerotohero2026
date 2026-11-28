@@ -38,8 +38,11 @@
 <text x="24" y="285" class="ink b">Spark Night · 19 Oct</text>
 <line x1="430" x2="430" y1="112" y2="270" class="accl"/>
 <text x="430" y="288" text-anchor="middle" class="ink b">Vibe Jam · 21 Nov</text>
-<circle cx="736" cy="175" r="5" class="acc"/>
-<text x="736" y="288" text-anchor="end" class="ink b">Demo Day · 12 Dec</text>
+<line x1="700" x2="700" y1="100" y2="250" class="accl"/>
+<text x="748" y="90" text-anchor="end" class="ink b">Code freeze · 10 Dec</text>
+<line x1="736" x2="736" y1="180" y2="272" class="accl"/>
+<circle cx="736" cy="175" r="7" class="acc"/>
+<text x="748" y="290" text-anchor="end" class="ink b">Demo Day · 12 Dec</text>
 
 <line x1="590" y1="70" x2="590" y2="252" class="here"/>
 <path d="M590 266 L582 252 L598 252 z" class="heref"/>

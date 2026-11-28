@@ -15,7 +15,7 @@
 
 You have to be there to win a prize.
 
-![Hecho en Osa Demo Day flyer: Saturday 12 December, 10 am, Awake, Uvita. Builders showcase their projects. Prizes awarded on the day. Bring your friends and family.](images/demo-day-flyer.jpg)
+<img src="images/demo-day-flyer.jpg" width="320" alt="Hecho en Osa Demo Day flyer: Saturday 12 December, 10 am, Awake, Uvita. Builders showcase their projects. Prizes awarded on the day. Bring your friends and family.">
 
 Share the flyer with your family and friends: everyone is welcome.
 
@@ -35,9 +35,9 @@ Still building? That's normal, and most of you are. Keep vibing, with one rule: 
 
 | | 🌱 Zero to Hero | 🚀 Pro |
 |---|---|---|
-| **Videos** | Watch all | Watch all |
-| **README.md** | Required | Required |
-| **Slides** | Required | Required |
+| **Videos** | [Watch all](https://hechoenosa.github.io/zerotohero2026/weeks/week-7/) | [Watch all](https://hechoenosa.github.io/zerotohero2026/weeks/week-7/) |
+| **README.md** | Required · [template](#step-3--write-your-readme-) | Required · [template](#step-3--write-your-readme-) |
+| **Slides** | Required · [apps](https://docs.google.com/presentation/d/18FqEpAv9nCgvmV_ItUICyCKMiVmWh4OWXychwK5Cpp0/copy) · [games](https://docs.google.com/presentation/d/1KKxcDoPPiCHWQaCnTNskjpwwgek50JlMCagEa8lPVMo/copy) | Required · [apps](https://docs.google.com/presentation/d/18FqEpAv9nCgvmV_ItUICyCKMiVmWh4OWXychwK5Cpp0/copy) · [games](https://docs.google.com/presentation/d/1KKxcDoPPiCHWQaCnTNskjpwwgek50JlMCagEa8lPVMo/copy) |
 | **What you send** | [🏁 Final submission form](https://hechoenosa.github.io/zerotohero2026/forms/final.html) | [🏁 Final submission form](https://hechoenosa.github.io/zerotohero2026/forms/final.html) |
 
 ## STEP 1 · Watch 🎬

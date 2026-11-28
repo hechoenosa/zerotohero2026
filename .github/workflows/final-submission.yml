@@ -7,7 +7,7 @@ permissions:
   contents: read
 jobs:
   check:
-    if: contains(github.event.issue.labels.*.name, 'final')
+    if: contains(github.event.issue.labels.*.name, 'final') || startsWith(github.event.issue.title, 'Final:')
     runs-on: ubuntu-latest
     steps:
       - uses: actions/github-script@v7

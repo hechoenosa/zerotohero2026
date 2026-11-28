@@ -15,7 +15,9 @@
 
 You have to be there to win a prize.
 
-![Save the date: Demo Day, Saturday 12 December. Arrive at 9:15 am to set up your station.](images/save-the-date.png)
+![Hecho en Osa Demo Day flyer: Saturday 12 December, 10 am, Awake, Uvita. Builders showcase their projects. Prizes awarded on the day. Bring your friends and family.](images/demo-day-flyer.jpg)
+
+Share the flyer with your family and friends: everyone is welcome.
 
 ## 🛠️ Where you are now
 
@@ -47,7 +49,7 @@ Still building? That's normal, and most of you are. Keep vibing, with one rule: 
 3. 🎬 A talk from Alex · *coming soon*
 4. 🎬 The prizes · *coming soon*
 
-**Optional:** 🎬 How I use AI, from Syed, one of our remote mentors · *coming soon*
+**Optional:** 🎬 [How I use AI](https://drive.google.com/file/d/1_qp96ZLHBifWMC1ftaL1JAz0Z2rk7GlM/view): Syed, one of our remote mentors
 
 ## STEP 2 · Make one thing work, start to end ✅
 

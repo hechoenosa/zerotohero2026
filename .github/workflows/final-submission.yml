@@ -7,7 +7,7 @@ permissions:
   contents: read
 jobs:
   check:
-    if: contains(github.event.issue.labels.*.name, 'final') || startsWith(github.event.issue.title, 'Final:')
+    if: contains(github.event.issue.labels.*.name, 'final') || startsWith(github.event.issue.title, 'Final:') || contains(github.event.issue.body, 'Link to my repo')
     runs-on: ubuntu-latest
     steps:
       - uses: actions/github-script@v7
@@ -78,5 +78,5 @@ jobs:
               'You can edit this form until **Thursday 10 December, 8 pm**. Each edit gets a fresh check.',
               'See you on Demo Day, **Saturday 12 December**. Arrive at **9:15 am** to set up your station. 🌴',
             ].join('\n'));
-            try { await github.rest.issues.removeLabel({ ...context.repo, issue_number: num, name: ok ? 'needs-fix' : 'submitted' }); } catch (e) {}
-            await label([ok ? 'submitted' : 'needs-fix']);
+            try { await github.rest.issues.removeLabel({ ...context.repo, issue_number: num, name: 'needs-fix' }); } catch (e) {}
+            await label(['submitted']);

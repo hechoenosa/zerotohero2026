@@ -30,18 +30,26 @@ Physical builds count too: for **Shipped**, a README with photos of your build i
 
 | Builder | Badges |
 |---|---|
-| [@middleloaf](https://github.com/middleloaf) | 🏅 Full Builder · 🎶 Vibe Jammer |
+| [@middleloaf](https://github.com/middleloaf) | 🏅 Full Builder · 🎶 Vibe Jammer · 🚀 Shipped |
 | [@osa-developer](https://github.com/osa-developer) | 🏅 Full Builder · 🎶 Vibe Jammer |
 | [@adam-creates-osa](https://github.com/adam-creates-osa) | 🏅 Full Builder · 🎶 Vibe Jammer |
 | [@ariel4685](https://github.com/ariel4685) | 🏅 Full Builder |
-| [@adrianshreds](https://github.com/adrianshreds) | 🎶 Vibe Jammer |
-| [@EliseyIvchenkov](https://github.com/EliseyIvchenkov) | 🎶 Vibe Jammer |
+| [@adrianshreds](https://github.com/adrianshreds) | 🎶 Vibe Jammer · 🚀 Shipped |
+| [@EliseyIvchenkov](https://github.com/EliseyIvchenkov) | 🎶 Vibe Jammer · 🚀 Shipped |
 | [@EK113-Rose](https://github.com/EK113-Rose) | 🎶 Vibe Jammer |
-| [@MeiLambert04](https://github.com/MeiLambert04) | 🎶 Vibe Jammer |
+| [@MeiLambert04](https://github.com/MeiLambert04) | 🎶 Vibe Jammer · 🚀 Shipped |
 | [@islapaige](https://github.com/islapaige) | 🎶 Vibe Jammer |
 | [@elle2012](https://github.com/elle2012) | 🎶 Vibe Jammer |
-| [@arilikesbikes](https://github.com/arilikesbikes) | 🎶 Vibe Jammer |
+| [@arilikesbikes](https://github.com/arilikesbikes) | 🎶 Vibe Jammer · 🚀 Shipped |
 | [@butter55573](https://github.com/butter55573) | 🎶 Vibe Jammer |
+| [@yoyosara](https://github.com/yoyosara) | 🚀 Shipped |
+| [@JackFri3s](https://github.com/JackFri3s) | 🚀 Shipped |
+| [@Ellemck2012](https://github.com/Ellemck2012) | 🚀 Shipped |
+| [@ikenigsvain](https://github.com/ikenigsvain) | 🚀 Shipped |
+| [@FabriceKH](https://github.com/FabriceKH) | 🚀 Shipped |
+| [@MyloC15](https://github.com/MyloC15) | 🚀 Shipped |
+| [@1frosya6](https://github.com/1frosya6) | 🚀 Shipped |
+| [@flynnzy12341234-lgtm](https://github.com/flynnzy12341234-lgtm) | 🚀 Shipped |
 
 *Mentors: add a row when you award a badge.*
 

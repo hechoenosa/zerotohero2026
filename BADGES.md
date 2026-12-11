@@ -32,7 +32,7 @@ Physical builds count too: for **Shipped**, a README with photos of your build i
 |---|---|
 | [@middleloaf](https://github.com/middleloaf) | 🏅 Full Builder · 🎶 Vibe Jammer · 🚀 Shipped |
 | [@osa-developer](https://github.com/osa-developer) | 🏅 Full Builder · 🎶 Vibe Jammer |
-| [@adam-creates-osa](https://github.com/adam-creates-osa) | 🏅 Full Builder · 🎶 Vibe Jammer |
+| [@adam-creates-osa](https://github.com/adam-creates-osa) | 🏅 Full Builder · 🎶 Vibe Jammer · 🚀 Shipped |
 | [@ariel4685](https://github.com/ariel4685) | 🏅 Full Builder |
 | [@adrianshreds](https://github.com/adrianshreds) | 🎶 Vibe Jammer · 🚀 Shipped |
 | [@EliseyIvchenkov](https://github.com/EliseyIvchenkov) | 🎶 Vibe Jammer · 🚀 Shipped |
@@ -50,6 +50,7 @@ Physical builds count too: for **Shipped**, a README with photos of your build i
 | [@MyloC15](https://github.com/MyloC15) | 🚀 Shipped |
 | [@1frosya6](https://github.com/1frosya6) | 🚀 Shipped |
 | [@flynnzy12341234-lgtm](https://github.com/flynnzy12341234-lgtm) | 🚀 Shipped |
+| [@julienhabak-maker](https://github.com/julienhabak-maker) | 🚀 Shipped |
 
 *Mentors: add a row when you award a badge.*
 
